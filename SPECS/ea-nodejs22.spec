@@ -71,6 +71,21 @@ echo -n /opt/cpanel/ea-nodejs22/bin/node > %{buildroot}/etc/cpanel/ea4/passenger
 %changelog
 * Wed Dec 16 2026 Cory McIntire <cory.mcintire@webpros.com> - 22.24.0-1
 - EA-13687: Update ea-nodejs22 from v22.23.5 to v22.24.0
+- CVE-2026-143941: http2 - retain file handles until pending reads complete (High)
+- CVE-2026-143942: tls - clear client authorization before renegotiation (High)
+- CVE-2026-143943: tls - validate bracketed IPv6 hosts against IP certificate names (High)
+- CVE-2026-143948: crypto - prevent synchronous passphrase prompts for public PEM keys (High)
+- CVE-2026-143884: http2 - close sessions when nghttp2 terminates after GOAWAY (Medium)
+- CVE-2026-143936: http2 - account for inbound DATA until applications consume it (Medium)
+- CVE-2026-143937: tls - require a session identity context for PSK resumption (Medium)
+- CVE-2026-143938: tls - honor an explicitly empty certificate authority list (Medium)
+- CVE-2026-143940: tls - honor revocation lists on contexts without a certificate (Medium)
+- CVE-2026-143947: tls - bind external session reuse to its SNI name (Medium)
+- CVE-2026-144275: http - hide proxy credentials in malformed-URL errors (Medium)
+- CVE-2026-144276: https - isolate per-request certificate identity checks (Medium)
+- CVE-2026-144277: tls - reject resuming unverified client sessions when authorization is required (Medium)
+- CVE-2026-144283: tls,http,http2 - stop handling data after socket destruction (Medium)
+- CVE-2026-123873: permission - enforce allowed paths for heap snapshot files (Low)
 
 * Wed Nov 11 2026 Cory McIntire <cory.mcintire@webpros.com> - 22.23.5-1
 - EA-13649: Update ea-nodejs22 from v22.23.4 to v22.23.5
